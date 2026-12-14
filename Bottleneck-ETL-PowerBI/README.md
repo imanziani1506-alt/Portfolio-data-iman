@@ -77,7 +77,7 @@ composé de deux tables de dimensions et de deux tables de faits.
 
 #### 🔗 Modèle de données
 
-![Modèle de données](./Modele-de-donnees-.png)
+![Modèle de données](./Modele-de-donnees.png)
 
 ### 5. Création des indicateurs de performance – DAX
 
