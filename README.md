@@ -27,7 +27,7 @@ Mon objectif est de combiner expertise métier et compétences techniques pour t
 
 ## 📁 Mes projets Data & Business Intelligence
 
-### 📊 1. Pilotage de la performance des projets – Sanitoral
+### 📊  Pilotage de la performance des projets – Sanitoral
 
 **Outils :** Power BI | Power Query | DAX
 
@@ -49,7 +49,7 @@ Conception d'un tableau de bord interactif permettant à la direction de suivre 
 ![Modèle de données Power BI](./Projet-6-PowerBI/Images/Modele-de-donnees.png)
 ---
 
-### 🐍 2. Nettoyage et analyse des données de stock
+### 🐍 Nettoyage et analyse des données de stock
 
 **Outils :** Python | Pandas | Matplotlib | Jupyter Notebook
 
@@ -65,7 +65,7 @@ Analyse et préparation des données de stock afin d'améliorer leur fiabilité 
 
 ---
 
-### 📈 3. Analyse de la satisfaction client – BestMarket
+### 📈 Analyse de la satisfaction client – BestMarket
 
 **Outils :** SQL | MySQL
 
@@ -82,7 +82,7 @@ Analyse des retours clients afin d'évaluer la satisfaction et d'identifier les 
 
 ---
 
-### 🔐 4. Protection et anonymisation des données – RGPD
+### 🔐 Protection et anonymisation des données – RGPD
 
 **Outils :** Excel | Power Query | SQL
 
@@ -99,7 +99,7 @@ Préparation d'une base de données CRM dans le respect des principes du RGPD, t
 
 ---
 
-### 🏠 5. Analyse des contrats d'assurance habitation
+### 🏠 Analyse des contrats d'assurance habitation
 
 **Outils :** SQL | MySQL
 
@@ -115,7 +115,7 @@ Exploitation d'une base de données de contrats d'assurance habitation afin d'id
 
 ---
 
-### 🏀 6. Analyse des performances NBA
+### 🏀 Analyse des performances NBA
 
 **Outils :** Excel | Tableaux croisés dynamiques
 
