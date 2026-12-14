@@ -48,7 +48,25 @@ Conception d'un tableau de bord interactif permettant à la direction de suivre 
 
 ![Modèle de données Power BI](./Projet-6-PowerBI/Images/Modele-de-donnees.png)
 ---
+### 🏢 Analyse et estimation du marché immobilier parisien
 
+**Outils :** Python | Pandas | NumPy | Matplotlib | SciPy | Scikit-learn
+
+Analyse de 26 196 transactions immobilières parisiennes afin
+d'étudier l'évolution du marché et d'estimer la valeur d'un
+portefeuille de 275 biens immobiliers.
+
+**Réalisations :**
+- Analyse exploratoire et statistique des données.
+- Étude des corrélations avec le coefficient de Pearson.
+- Modélisation prédictive par régression linéaire multiple.
+- Évaluation des performances du modèle avec la MAPE.
+- Segmentation des biens immobiliers avec K-Means.
+- Interprétation des résultats et recommandations métier.
+
+👉 [Consulter le projet](./Immobilier-Paris-Python)
+
+---
 ### 🐍 Nettoyage et analyse des données de stock
 
 **Outils :** Python | Pandas | Matplotlib | Jupyter Notebook
