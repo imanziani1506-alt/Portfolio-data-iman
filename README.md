@@ -16,6 +16,8 @@ Mon objectif est de combiner expertise métier et compétences techniques pour t
 |---|---|
 | **Business Intelligence** | Power BI, Power Query, DAX, modélisation de données |
 | **Bases de données** | SQL, MySQL, SQLite |
+| **Machine Learning** | Régression linéaire multiple, K-Means, Scikit-learn |
+| **Statistiques** | Analyse descriptive, corrélation de Pearson, évaluation des modèles (MAPE) |
 | **Programmation** | Python, Pandas, Matplotlib, Jupyter Notebook |
 | **Excel avancé** | Tableaux croisés dynamiques, fonctions avancées, graphiques |
 | **Préparation des données** | Extraction, transformation, nettoyage, ETL |
