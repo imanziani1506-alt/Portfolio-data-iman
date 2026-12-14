@@ -1,20 +1,27 @@
-
 # 👋 Bonjour, je suis Iman Bouskour
 
-🎯 **Business Intelligence Analyst | Recherche d'un stage Data Analyst**
+**Business Intelligence Analyst | Data Analyst | Contrôle de gestion**
 
-Actuellement en formation **Bac+3/4 Business Intelligence Analyst**, je développe mes compétences en analyse, traitement et visualisation des données.
+Titulaire d'un Bac+5 en audit et contrôle de gestion et forte d'une expérience professionnelle en contrôle de gestion, je me spécialise actuellement en Business Intelligence et en analyse de données chez OpenClassrooms.
 
-Je recherche actuellement un **stage Data Analyst** afin de mettre en pratique mes compétences et de contribuer à des projets d’analyse de données.
+Mon objectif est de combiner expertise métier et compétences techniques pour transformer les données en indicateurs de performance et faciliter la prise de décision.
+
+🎯 **À la recherche d'un stage en Data Analysis / Business Intelligence.**
+
+---
 
 ## 🛠️ Compétences techniques
 
-- 🐍 **Python** : Pandas, Jupyter Notebook
-- 🗄️ **SQL** : requêtes, jointures, agrégations, analyse de données
-- 📊 **Power BI** : Power Query, DAX, dashboards et KPI
-- 📈 **Excel** : tableaux croisés dynamiques, fonctions et graphiques
-- 🔄 **Data preparation** : nettoyage et transformation des données
-- 🔐 **RGPD** : anonymisation et traitement des données
+| Domaine | Compétences |
+|---|---|
+| **Business Intelligence** | Power BI, Power Query, DAX, modélisation de données |
+| **Bases de données** | SQL, MySQL, SQLite |
+| **Programmation** | Python, Pandas, Matplotlib, Jupyter Notebook |
+| **Excel avancé** | Tableaux croisés dynamiques, fonctions avancées, graphiques |
+| **Préparation des données** | Extraction, transformation, nettoyage, ETL |
+| **Pilotage de la performance** | KPI, suivi budgétaire, analyse des écarts |
+| **Protection des données** | RGPD, anonymisation des données |
+
 
 ---
 
