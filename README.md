@@ -49,6 +49,7 @@ Conception d'un tableau de bord interactif permettant à la direction de suivre 
 ![Modèle de données Power BI](./Projet-6-PowerBI/Images/Modele-de-donnees.png)
 
 👉 [Consulter le projet](./Projet-6-PowerBI)
+
 ---
 ### 🏢 Analyse et estimation du marché immobilier parisien
 
