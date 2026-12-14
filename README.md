@@ -42,14 +42,11 @@ Conception d'un tableau de bord interactif permettant à la direction de suivre 
 - Création de visualisations interactives et de filtres dynamiques.
 #### 📊 Aperçu du tableau de bord Power BI
 
-![Tableau de bord Sanitoral](./Projet-6-PowerBI/Accueil.png)
+![Tableau de bord Sanitoral](./Projet-6-PowerBI/Images/Accueil.png)
 
 #### 🔗 Modélisation des données
 
-![Modèle de données Power BI](./Projet-6-PowerBI/Modele-de-donnees.png)
-
-👉 [Consulter le projet](./Projet-6-PowerBI)
-
+![Modèle de données Power BI](./Projet-6-PowerBI/Images/Modele-de-donnees.png)
 ---
 
 ### 🐍 2. Nettoyage et analyse des données de stock
