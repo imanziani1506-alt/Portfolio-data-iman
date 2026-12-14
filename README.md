@@ -25,72 +25,106 @@ Mon objectif est de combiner expertise métier et compétences techniques pour t
 
 ---
 
-# 📂 Projets
+## 📁 Mes projets Data & Business Intelligence
 
-### 🏀 1. Analyse des performances NBA avec Excel
+### 📊 1. Pilotage de la performance des projets – Sanitoral
 
-**Objectif :** Analyser les performances des joueurs NBA à partir de données statistiques et mettre en évidence différents indicateurs de performance.
+**Outils :** Power BI | Power Query | DAX
 
-**Outils :** Excel
+Conception d'un tableau de bord interactif permettant à la direction de suivre la performance de projets internationaux et d'identifier les situations à risque.
 
-**Résumé :** Analyse des statistiques des joueurs, création d’indicateurs et réalisation de visualisations permettant de comparer les performances individuelles et collectives.
+**Réalisations :**
+- Nettoyage et transformation des données avec Power Query.
+- Modélisation des données et création de relations entre les tables.
+- Création d'indicateurs de performance (KPI) avec DAX.
+- Analyse des écarts budgétaires et des délais.
+- Identification des projets en alerte selon un seuil de 15 %.
+- Création de visualisations interactives et de filtres dynamiques.
 
-👉 [Voir le projet complet](./Projet-1-NBA-Excel/)
+👉 [Consulter le projet](./Projet-6-PowerBI)
+
 ---
 
-### 🏠 2. Analyse de données d’assurance habitation avec SQL
+### 🐍 2. Nettoyage et analyse des données de stock
 
-**Objectif :** Analyser des contrats d’assurance habitation afin d’identifier des tendances et des informations utiles à la prise de décision.
+**Outils :** Python | Pandas | Matplotlib | Jupyter Notebook
 
-**Outils :** SQL
+Analyse et préparation des données de stock afin d'améliorer leur fiabilité et de faciliter leur exploitation.
 
-**Résumé :** Analyse des contrats selon leurs caractéristiques, notamment le type de logement et leur répartition géographique, afin d’identifier les tendances et les facteurs pouvant influencer les résultats.
+**Réalisations :**
+- Analyse exploratoire des données.
+- Détection et traitement des valeurs manquantes.
+- Identification des incohérences et des valeurs aberrantes.
+- Création de visualisations statistiques.
 
-👉 [Voir le projet complet](./Projet-2-Assurance-SQL/)
+👉 [Consulter le projet](./Projet-5-Python-Stock)
+
 ---
 
-### 🔐 3. Collecte et traitement de données conformes au RGPD
+### 📈 3. Analyse de la satisfaction client – BestMarket
 
-**Objectif :** Assurer la conformité d’une base de données CRM au RGPD tout en conservant sa valeur analytique.
+**Outils :** SQL | MySQL
 
-**Outils :** SQL, Excel, Power Query
+Analyse des retours clients afin d'évaluer la satisfaction et d'identifier les axes d'amélioration de l'expérience client.
 
-**Résumé :** Identification et traitement des données personnelles et sensibles, anonymisation des données à risque et préparation d’un jeu de données exploitable pour l’analyse.
+**Réalisations :**
+- Exploitation d'une base de données relationnelle.
+- Création de requêtes SQL complexes.
+- Calcul du Net Promoter Score (NPS).
+- Analyse des performances par magasin et par canal.
+- Identification des axes d'amélioration.
 
-👉 [Voir le projet complet](./Projet-3-RGPD/)
+👉 [Consulter le projet](./Projet-4-BestMarket-SQL)
+
 ---
 
-### 📊 4. Analyse de la satisfaction client avec SQL
+### 🔐 4. Protection et anonymisation des données – RGPD
 
-**Objectif :** Analyser les retours clients de BestMarket afin de mesurer la satisfaction et d’identifier des axes d’amélioration.
+**Outils :** Excel | Power Query | SQL
 
-**Outils :** SQL, MySQL
+Préparation d'une base de données CRM dans le respect des principes du RGPD, tout en préservant sa valeur analytique.
 
-**Résumé :** Exploitation d’une base de données relationnelle contenant les retours clients, les produits et les magasins. Analyse des retours, de la satisfaction, des performances des magasins et produits, ainsi que des recommandations et du NPS. :chatgpt-content-reference{index="1"}
+**Réalisations :**
+- Identification des données personnelles.
+- Anonymisation des données.
+- Création de tranches d'âge et de revenus.
+- Contrôle de la qualité des données.
+- Analyse des indicateurs de satisfaction client.
 
-👉 **[Voir le projet complet](./Projet-4-BestMarket-SQL/)**
+👉 [Consulter le projet](./Projet-3-RGPD)
+
 ---
 
-### 5. Nettoyage et analyse des données de stock avec Python
+### 🏠 5. Analyse des contrats d'assurance habitation
 
-**Objectif :** Explorer et nettoyer un jeu de données afin d’identifier les anomalies et d’améliorer la qualité des données.
+**Outils :** SQL | MySQL
 
-**Outils :** Python, Pandas, Jupyter Notebook
+Exploitation d'une base de données de contrats d'assurance habitation afin d'identifier les tendances et les caractéristiques du portefeuille.
 
-**Résumé :** Exploration des données, traitement des valeurs manquantes et incohérentes, identification des valeurs aberrantes et préparation des données pour l’analyse.
+**Réalisations :**
+- Importation et structuration des données.
+- Création de requêtes SQL avec jointures et agrégations.
+- Analyse géographique des contrats.
+- Analyse des cotisations et des caractéristiques des logements.
 
-👉 [Voir le projet complet](./Projet-5-Python-Stock/)
+👉 [Consulter le projet](./Projet-2-Assurance-SQL)
+
 ---
 
-## 📊 6. Tableau de bord dynamique de suivi de projets avec Power BI
+### 🏀 6. Analyse des performances NBA
 
-**Objectif :** Concevoir un tableau de bord interactif pour suivre l’avancement et la performance des projets.
+**Outils :** Excel | Tableaux croisés dynamiques
 
-**Outils :** Power BI, Power Query, DAX
+Analyse des performances individuelles et collectives des joueurs NBA à partir de données statistiques.
 
-**Résumé :** Création d’un dashboard interactif avec des indicateurs de performance, l’analyse des coûts et des délais, ainsi que l’identification des projets en alerte.
+**Réalisations :**
+- Préparation et traitement des données.
+- Création de tableaux croisés dynamiques.
+- Construction d'indicateurs de performance.
+- Création de graphiques comparatifs.
 
-👉 **[Voir le projet complet](./Projet-6-PowerBI/)**
+👉 [Consulter le projet](./Projet-1-NBA-Excel)
+
 ---
 
 
