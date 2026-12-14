@@ -44,6 +44,10 @@ Conception d'un tableau de bord interactif permettant à la direction de suivre 
 
 ![Tableau de bord Sanitoral](./Projet-6-PowerBI/Images/Accueil.png)
 
+👉 [Consulter le projet](./Projet-6-PowerBI)
+
+---
+
 #### 🔗 Modélisation des données
 
 ![Modèle de données Power BI](./Projet-6-PowerBI/Images/Modele-de-donnees.png)
