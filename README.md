@@ -26,9 +26,35 @@ Mon objectif est de combiner expertise métier et compétences techniques pour t
 
 
 ---
-
 ## 📁 Mes projets Data & Business Intelligence
 
+### 📊 Bottleneck – Analyse des performances commerciales et financières
+
+🟠 **Projet en cours de finalisation**
+
+**Outils :** Power BI | Power Query | DAX | SQLite | ODBC
+
+Conception d'une solution décisionnelle permettant de piloter
+les performances commerciales et financières, depuis
+l'extraction des données jusqu'à leur visualisation.
+
+**Réalisations :**
+
+- Analyse de l'environnement et de la qualité des données.
+- Comparaison des méthodes d'extraction ODBC, CSV et ETL.
+- Nettoyage et transformation des données avec Power Query.
+- Modélisation dimensionnelle en constellation.
+- Création de mesures DAX et d'indicateurs de performance.
+- Analyse du chiffre d'affaires, des marges et des stocks.
+- Conception d'un tableau de bord avec navigation interactive.
+
+#### 📊 Aperçu du tableau de bord Power BI
+
+![Tableau de bord Bottleneck](./Bottleneck-ETL-PowerBI/Accueil.png)
+
+👉 [Consulter le projet](./Bottleneck-ETL-PowerBI)
+
+---
 ### 📊  Pilotage de la performance des projets – Sanitoral
 
 **Outils :** Power BI | Power Query | DAX
